@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": "pubmed-43103798",
+      "category": "research",
+      "image": "/media/mobility.jpg",
+      "publishedAt": "2026-12-01",
+      "readMinutes": 3,
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43103798/",
+      "journal": "Seminars in oncology nursing",
+      "evidence": "Systematic Review, Review, Journal Article",
+      "origin": "ai",
+      "originalTitle": "Psychometric Properties of Self-Reported Measures of Shoulder and Neck Dysfunction in Patients with Head and Neck Cancer: A COSMIN-Guided Systematic Review.",
+      "doi": "10.1016/j.soncn.2026.152289",
+      "pmid": "43103798",
+      "fa": {
+        "title": "کدام پرسش‌نامه برای اختلال شانه و گردن؟",
+        "excerpt": "یک مرور نظام‌مند، شواهد ابزارهای خودگزارشی را در افراد مبتلا به سرطان سر و گردن بررسی کرد.",
+        "body": "این مرور نظام‌مندِ مبتنی بر راهنمای COSMIN، ۱۴ مطالعه درباره ۱۱ ابزار خودگزارشی را ارزیابی کرد. شاخص اختلال پس از دیسکسیون گردن، روایی محتوایی و همسانی درونی کافی داشت و توصیه درجه A دریافت کرد؛ در میان ابزارهای بررسی‌شده، شواهد قوی‌تری برای سنجش اختلال شانه و گردن در این جمعیت داشت. بااین‌حال، ابزارها از نظر چارچوب مفهومی و حوزه‌های پوشش‌داده‌شده متفاوت بودند و برخی چندین بُعد، از جمله نشانه‌ها، عملکرد جسمی و مشارکت را ترکیب می‌کردند.",
+        "takeaways": [
+          "شاخص اختلال پس از دیسکسیون گردن در این مرور پشتوانه روان‌سنجی قوی‌تری داشت.",
+          "شواهد مربوط به سنجش تغییر در طول زمان، از جمله خطای اندازه‌گیری و پاسخ‌دهی به تغییر، برای بیشتر ابزارها محدود یا موجود نبود."
+        ],
+        "limitations": "این نتیجه به شواهد مطالعات واردشده به مرور وابسته است. کمبود شواهد طولی، از جمله برای شاخص پیشنهادی، توانایی تشخیص تغییر بالینی معنادار را نامطمئن می‌کند."
+      },
+      "en": {
+        "title": "Choosing a measure for shoulder and neck problems",
+        "excerpt": "A systematic review examined self-reported measures in people with head and neck cancer.",
+        "body": "This COSMIN-guided systematic review assessed 14 studies covering 11 self-reported instruments. The Neck Dissection Impairment Index had sufficient content validity and internal consistency and received a Grade A recommendation. Among the measures reviewed, it had the strongest evidence for assessing shoulder and neck dysfunction in this population. However, instruments varied substantially in their conceptual frameworks and coverage; some combined symptoms, physical function, and participation.",
+        "takeaways": [
+          "The Neck Dissection Impairment Index had the strongest measurement evidence in this review.",
+          "Evidence on change over time—including measurement error and responsiveness—was limited or absent for most instruments."
+        ],
+        "limitations": "Findings depend on the studies included in the review. Limited longitudinal evidence, including for the recommended index, leaves its ability to detect meaningful clinical change uncertain."
+      }
+    },
+    {
       "id": "pubmed-43101480",
       "category": "research",
       "image": "/media/mobility.jpg",
@@ -389,7 +423,7 @@
     "configured": true,
     "schedule": "0 9 * * 6",
     "timezone": "Asia/Tehran",
-    "lastSuccess": "2026-11-28T14:25:37.891Z",
+    "lastSuccess": "2026-12-05T14:37:05.793Z",
     "status": "published"
   }
 }
